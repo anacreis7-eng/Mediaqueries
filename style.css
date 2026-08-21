@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url("./imagens/back-tv.jpg");
+    height: 100vh;
+    width: 100vw;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.cima{
+    align-items: center;
+    flex-direction: column;
+    background-color:white;
+    padding: 60px;
+    display: flex;
+    margin: 0% 5%;
+    border-radius: 10px;
+    opacity: 80%;
+}
+
+.imagem_tv{
+    width: 230px;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    text-shadow: -1px -1px 5px #000;
+}
+
+.imagem_pc{
+    display: none;
+}
+
+.imagem_table{
+    display: none;
+}
+
+.imagem_phone{
+    display: none;
+}
+
+.imagem_print{
+    display: none;
+}
+
+@media (max-width: 1200px) and (min-width: 992px){
+    body{
+        background-image: url(./imagens/back-pc.jpg);
+    }
+    .imagem_pc{
+        display: block;
+        width: 200px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .imagem_tv{
+        display: none;
+    }
+    .titulo{
+        color: #000;
+    }
+
+}
+
+@media (max-width: 992px) and (min-width: 768px){
+    body{
+        background-image: url("./imagens/back-tablet.jpg");
+    }
+    .imagem_table{
+        display: block;
+        width: 150px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .imagem_tv{
+        display: none;
+    }
+}
+
+@media (max-width: 768px) and (min-width: 600px){
+    body{
+        background-image: url("./imagens/back-phone.jpg");
+    }
+    .imagem_phone{
+        display: block;
+        width: 150px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .imagem_tv{
+        display: none;
+    }
+        .titulo{
+        color: #000;
+    }
+}
+
+@media (max-width: 600px){
+    body{
+        background-image: url("./imagens/back-print.jpg");
+    }
+    .imagem_print{
+        display: block;
+        width: 100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .imagem_tv{
+        display: none;
+    }
+}
